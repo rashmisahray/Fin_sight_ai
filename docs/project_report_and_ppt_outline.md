@@ -255,5 +255,5 @@ FinSight AI was engineered across 10 progressive development phases:
 - **Summary**: FinSight AI provides a modern, secure, and intelligent platform for total financial control.
 - **Live Demo & Links**:
   - Interactive Swagger API: `http://localhost:8000/api/docs/`
-  - GitHub Repository: `https://github.com/Kushagra05Chaudhary/finSight-ai`
+  - GitHub Repository: `https://github.com/rashmisahray/Fin_sight_ai`
 - **Questions & Discussion**

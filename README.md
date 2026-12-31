@@ -3,7 +3,7 @@
 # 💹 FinSight AI
 ### Smart Personal Finance Management Platform
 
-[![CI](https://github.com/Kushagra05Chaudhary/finSight-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/Kushagra05Chaudhary/finSight-ai/actions/workflows/ci.yml)
+[![CI](https://github.com/rashmisahray/Fin_sight_ai/actions/workflows/ci.yml/badge.svg)](https://github.com/rashmisahray/Fin_sight_ai/actions/workflows/ci.yml)
 ![Phase](https://img.shields.io/badge/Phase-10%20%E2%80%93%20Production%20Ready-success)
 ![Stack](https://img.shields.io/badge/Stack-Django%20%7C%20React%20%7C%20PostgreSQL-informational)
 ![License](https://img.shields.io/badge/License-MIT-green)
@@ -81,8 +81,8 @@ finSight-ai/
 ### 1. Clone & Setup Environment
 
 ```bash
-git clone https://github.com/Kushagra05Chaudhary/finSight-ai.git
-cd finSight-ai
+git clone https://github.com/rashmisahray/Fin_sight_ai.git
+cd Fin_sight_ai
 
 # Copy template environment file
 cp .env.example .env
